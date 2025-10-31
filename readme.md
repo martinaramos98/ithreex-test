@@ -62,15 +62,17 @@ pnpm run start
 pnpm run start:docker
 ```
 
-Nota importante: Se debe ejecutar la migracion de las entidades a la base de datos con
+### Uso de Prisma
+
+**Nota importante**: Se debe ejecutar la migracion de las entidades a la base de datos con
 pnpm prisma:migrate
 
-luego, para aplicar los cambios se debe ejecutar
-npx prisma db push
+Luego, para aplicar los cambios se debe ejecutar
+`npx prisma db push`
 
-se puede utilizar prisma estudio como gestion con
+Se puede utilizar prisma estudio como gestion con
 
-npx prisma studio
+`npx prisma studio`
 
 ```
 
@@ -84,7 +86,6 @@ El backend utiliza `dotenv`; crea un archivo `.env` dentro de `backend/` con al 
 
 DATABASE_URL="postgresql://postgres:postgres@localhost:5432/appdb?schema=public"
 PORT=8000
-NODE_ENV=development
 
 ````
 
@@ -166,3 +167,7 @@ docker compose run --rm backend pnpm run prisma:migrate
 - Asegurarse de ejecutar el comando de Prisma para generar entidades y migraciones, y por ultimo hacer un push para aplicar los cambios a la base de datos.
 - Si el frontend no llega al backend en contenedores:
   - Comprueba `VITE_API_URL` y que el backend esté en el puerto 8000.
+ 
+## Insersion de Empleados
+
+Se dejo un script `test.sql` para ejecutar en su dbms de preferencia para poder visualizar el Proyecto realizado
