@@ -74,19 +74,6 @@ Se puede utilizar prisma estudio como gestion con
 
 `npx prisma studio`
 
-```
-
-o ajustar el script `dev` en `backend/package.json` a `ts-node src/index.ts`.
-
-### Variables de entorno
-
-El backend utiliza `dotenv`; crea un archivo `.env` dentro de `backend/` con al menos la cadena de conexión de la base de datos. Un ejemplo mínimo:
-
-```
-
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/appdb?schema=public"
-PORT=8000
-
 ````
 
 Adapta `DATABASE_URL` según tu entorno (local o Docker). Cuando uses Docker Compose, la configuración en `docker-compose.yml` ya define `DATABASE_URL` apuntando al servicio `db`.
