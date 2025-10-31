@@ -1,0 +1,1 @@
+{"version":3,"file":"IEmployeeService.d.ts","sourceRoot":"","sources":["../../src/interfaces/IEmployeeService.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,WAAW,EAAE,MAAM,uBAAuB,CAAC;AAEzD,MAAM,WAAW,gBAAgB;IAC/B,eAAe,CAAC,EAAE,EAAE,MAAM,GAAG,OAAO,CAAC,WAAW,GAAG,IAAI,CAAC,CAAC;IACzD,eAAe,IAAI,OAAO,CAAC,WAAW,EAAE,CAAC,CAAC;CAC3C"}
